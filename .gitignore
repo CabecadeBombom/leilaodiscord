@@ -1,0 +1,11 @@
+# .gitignore
+node_modules/
+
+# Segredos (token do Discord e chave do Firebase) - NUNCA subir
+.env
+**/.env
+firebase-adminsdk.json
+*firebase-adminsdk*.json
+
+# Backups compactados (podem conter segredos)
+*.zip
